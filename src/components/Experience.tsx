@@ -118,9 +118,20 @@ export function Experience() {
                               <span>{item.location}</span>
                             </div>
 
-                            <p className="max-w-3xl text-sm leading-relaxed text-fg-muted sm:text-base md:text-lg">
-                              {item.description}
-                            </p>
+                            {item.points && item.points.length > 0 ? (
+                              <ul className="max-w-3xl space-y-2 text-sm leading-relaxed text-fg-muted sm:text-base md:text-lg">
+                                {item.points.map((pt, i) => (
+                                  <li key={i} className="flex items-start gap-2.5">
+                                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-fg-subtle" aria-hidden />
+                                    <span>{pt}</span>
+                                  </li>
+                                ))}
+                              </ul>
+                            ) : (
+                              <p className="max-w-3xl text-sm leading-relaxed text-fg-muted sm:text-base md:text-lg">
+                                {item.description}
+                              </p>
+                            )}
 
                             {/* Tech Tag Pills */}
                             <div className="mt-6 flex flex-wrap gap-2">

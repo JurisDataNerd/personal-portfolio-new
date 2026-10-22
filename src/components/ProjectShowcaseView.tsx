@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ProjectItem } from "@/data/site";
+import { ProjectItem, site } from "@/data/site";
 import { Header } from "./Header";
 import { Contact } from "./Contact";
 import { TechIcon } from "./TechIcon";
@@ -108,8 +108,68 @@ export function ProjectShowcaseView({ project }: Props) {
     description: project.subtitle,
   }));
 
+  const projectJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: site.url,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Projects",
+            item: `${site.url}/#projects`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: project.title,
+            item: `${site.url}${project.href}`,
+          },
+        ],
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${site.url}${project.href}#software`,
+        name: project.title,
+        headline: project.subtitle,
+        description: project.description,
+        applicationCategory: "WebApplication",
+        operatingSystem: "All",
+        image: `${site.url}${project.image}`,
+        url: `${site.url}${project.href}`,
+        author: {
+          "@type": "Person",
+          name: site.name,
+          url: site.url,
+        },
+        creator: {
+          "@type": "Person",
+          name: site.name,
+          url: site.url,
+        },
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+        },
+        keywords: project.tags.join(", "),
+      },
+    ],
+  };
+
   return (
-    <div className="min-h-screen">
+    <div className="min-h-[100dvh]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd) }}
+      />
       <Header />
 
       <main>

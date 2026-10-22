@@ -178,9 +178,20 @@ export function PrintPortfolio() {
                     {item.period}
                   </span>
                 </div>
-                <p className="mt-1 text-[8.5pt] leading-relaxed text-slate-700 text-justify">
-                  {item.description}
-                </p>
+                {item.points && item.points.length > 0 ? (
+                  <ul className="mt-1 space-y-0.5 text-[8.5pt] leading-relaxed text-slate-700">
+                    {item.points.map((pt, i) => (
+                      <li key={i} className="flex items-start gap-1.5">
+                        <span className="text-slate-400 font-bold leading-none mt-1">•</span>
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="mt-1 text-[8.5pt] leading-relaxed text-slate-700 text-justify">
+                    {item.description}
+                  </p>
+                )}
                 <div className="mt-1.5 flex flex-wrap gap-1">
                   {item.tags.map((tag) => (
                     <span key={tag} className="text-[7pt] font-medium uppercase tracking-wider px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-200">

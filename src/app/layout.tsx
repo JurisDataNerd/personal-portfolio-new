@@ -121,6 +121,19 @@ export default function RootLayout({
         sameAs: site.socials.map((s) => s.href),
         image: `${site.url}/images/fauzan-06.png`,
         description: site.description,
+        knowsAbout: site.skills.marquee.map((s) => s.name),
+        worksFor: [
+          {
+            "@type": "Organization",
+            name: "PT Gadjah Medika Cendekia",
+          },
+        ],
+        alumniOf: [
+          {
+            "@type": "EducationalOrganization",
+            name: "Universitas Nahdlatul Ulama Yogyakarta",
+          },
+        ],
         address: {
           "@type": "PostalAddress",
           addressCountry: "ID",
@@ -133,6 +146,18 @@ export default function RootLayout({
         name: `${site.name} Portfolio`,
         description: site.description,
         publisher: {
+          "@id": `${site.url}/#person`,
+        },
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": `${site.url}/#profilepage`,
+        url: site.url,
+        name: `${site.name} — ${site.title}`,
+        isPartOf: {
+          "@id": `${site.url}/#website`,
+        },
+        mainEntity: {
           "@id": `${site.url}/#person`,
         },
       },

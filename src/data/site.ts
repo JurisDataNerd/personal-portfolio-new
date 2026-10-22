@@ -36,6 +36,7 @@ export interface ExperienceItem {
   period: string;
   location: string;
   description: string;
+  points?: string[];
   logo?: string;
   tags: string[];
 }
@@ -103,35 +104,77 @@ export const site = {
     items: [
       {
         id: "01",
-        role: "Fullstack Web Developer",
-        company: "PT. Gajah Medika Cendekia",
+        role: "Head of Information & Technology",
+        company: "PT Gadjah Medika Cendekia",
         period: "September 2025 — Present",
         location: "Yogyakarta, Indonesia",
         logo: "/medskill.webp",
         description:
-          "Developed and scaled MedSkill LMS, a production-ready medical platform currently serving 700+ medical students across Indonesia for UKMPPD exam preparation and equipment rental. Architected a full-stack system using React, Node.js, and Supabase, integrating automated payment gateways and a custom CMS that reduced administrative overhead by 60%, contributing to a 2× increase in student engagement compared to traditional learning methods.",
+          "Led technology development and engineering for MedSkill LMS and Praxis OSCE medical platforms, scaling systems to 1,000+ medical students across Indonesia.",
+        points: [
+          "Scaled MedSkill LMS to 1,000+ medical students across Indonesia for UKMPPD board preparation.",
+          "Architected Praxis OSCE with AI Visual Standardized Patients across 10+ clinical exam stations.",
+        ],
         tags: ["React", "Node.js", "Supabase", "PostgreSQL", "Express", "Payment Gateway"],
       },
       {
         id: "02",
+        role: "Fullstack Game & Web Developer",
+        company: "Engineering Career Center (ECC)",
+        period: "September 2026 — November 2026",
+        location: "Yogyakarta, Indonesia",
+        logo: "/ecc-logo.webp",
+        description:
+          "Architected and developed ECC Future Quest, an interactive 2D RPG learning management and talent assessment platform for 100+ participants in the SIAP IMPACT 2026 bootcamp by ECC & Kemendukbangga (BKKBN).",
+        points: [
+          "Developed ECC Future Quest for 100+ participants across a 3-stage innovation bootcamp funnel.",
+          "Integrated Phaser 3 with React 18, powering 50+ interactive gamified quiz battles and quests.",
+        ],
+        tags: ["React 18", "TypeScript", "Phaser 3", "Vite", "Supabase", "PostgreSQL", "TailwindCSS"],
+      },
+      {
+        id: "03",
+        role: "Lead IT & Digital Support",
+        company: "GENIUS UNU 2026 — PKKMB UNU Jogja",
+        period: "August 2026 — September 2026",
+        location: "Yogyakarta, Indonesia",
+        logo: "/genius-logo-with-tagline.webp",
+        description:
+          "Architected and deployed a multi-portal real-time gamification and campus orientation platform for UNU Yogyakarta's 2026 orientation (PKKMB), engaging 400+ freshmen across 6 active zones.",
+        points: [
+          "Led a team of 5+ student developers to build and deploy real-time gamification for 400+ freshmen.",
+          "Streamed live WebSocket leaderboard telemetry with sub-second (<200ms) latency across 9 checkpoints.",
+        ],
+        tags: ["Vue 3", "Nuxt 4", "Bun", "Elysia.js", "TypeScript", "PostgreSQL", "Drizzle ORM", "WebSockets", "Docker"],
+      },
+      {
+        id: "04",
         role: "Laboratory Assistant",
         company: "UNU Yogyakarta",
         period: "November 2025 - January 2026",
         location: "Yogyakarta, Indonesia",
         logo: "/unu.webp",
         description:
-          "Lead Assistant for Web Programming & Assistant for Programming Algorithms, mentoring 180+ students across 5 classes in full-stack development and logical problem-solving. Delivered technical instruction in Python (OOP, Data Structures) and Web Technologies (Next.js, Node.js, PostgreSQL) while designing practicum modules and evaluating student final projects.",
+          "Lead Assistant for Web Programming & Programming Algorithms, mentoring 180+ students across 5 classes in full-stack web development and computer science fundamentals.",
+        points: [
+          "Mentored 180+ students across 5 classes in Web Programming (Next.js, PostgreSQL) and Algorithms (Python).",
+          "Designed 14 practicum lab modules and evaluated 40+ final fullstack student capstone projects.",
+        ],
         tags: ["Next.js", "Python", "Node.js", "PostgreSQL", "Data Structures", "Algorithms"],
       },
       {
-        id: "03",
+        id: "05",
         role: "Cyber Security Track Mentor",
         company: "Informatics Study Jam — Himatika UNU Jogja",
         period: "2025",
         location: "Yogyakarta, Indonesia",
         logo: "/himatika.webp",
         description:
-          "Mentored informatics students in the Cyber Security Track during Informatics Study Jam hosted by Himatika UNU Jogja. Delivered hands-on instruction in Linux system administration, command-line utilities, network defense fundamentals, penetration testing concepts, and ethical hacking practices.",
+          "Mentored informatics students in Linux system administration, network defense fundamentals, and ethical hacking practices.",
+        points: [
+          "Mentored 35+ informatics students in Linux system administration and core network defense concepts.",
+          "Conducted 8 hands-on lab sessions on vulnerability auditing and command-line ethical hacking tools.",
+        ],
         tags: ["Cyber Security", "Linux", "Network Security", "Penetration Testing", "Ethical Hacking"],
       },
     ] as ExperienceItem[],
@@ -210,6 +253,97 @@ export const site = {
         githubUrl: "https://github.com/fauzanarisanto",
         liveUrl: "https://osce.medskillindonesia.com",
         nextProject: {
+          title: "ECC Future Quest",
+          year: "2026",
+          role: "Gamified 2D RPG Learning & Talent Selection",
+          href: "/projects/ecc-future-quest",
+        },
+      },
+      {
+        id: "03",
+        slug: "ecc-future-quest",
+        role: "Lead Fullstack Developer",
+        year: "2026",
+        status: "Completed",
+        title: "ECC Future Quest",
+        subtitle: "Gamified 2D RPG Learning & Talent Selection Platform",
+        description:
+          "An interactive 2D RPG learning and talent-selection web platform developed for SIAP IMPACT 2026 by ECC & Kemendukbangga (BKKBN), onboarding and evaluating 100+ participants across 3 competitive stages.",
+        href: "/projects/ecc-future-quest",
+        image: "/images/ecc-future-quest-1.png",
+        imageAlt: "ECC Future Quest 2D RPG Platform Showcase",
+        gallery: [
+          "/images/ecc-future-quest-1.png",
+          "/images/ecc-future-quest-2.png",
+          "/images/ecc-future-quest-3.png",
+          "/images/ecc-future-quest-4.png",
+        ],
+        tags: [
+          "React 18",
+          "TypeScript",
+          "Phaser 3",
+          "Vite",
+          "Supabase",
+          "PostgreSQL",
+          "TailwindCSS",
+          "Bun",
+          "Python",
+        ],
+        fullDescription:
+          "ECC Future Quest is a full-stack, gamified learning and talent-selection web application developed for SIAP IMPACT 2026, a prestigious national innovation bootcamp initiated by ECC in partnership with Kemendukbangga (Ministry of Population and Family Development / BKKBN). The platform successfully onboarded and evaluated 100+ top participants across a 3-stage competitive bootcamp funnel (Discover, Build, and Pitch), narrowing them down to final cohorts through gamified deliverables, interactive quiz monster battles, and real-time assessments.",
+        features: [
+          "Immersive 2D RPG Exploration: Custom Phaser 3 engine with top-down tilemaps, WASD / virtual touch-joystick controls, and interactive in-game quest boards",
+          "Knowledge Quest & Quiz Battles: Interactive battle system where participants fight Quiz Monsters and Stage Bosses by answering technical questions to earn XP",
+          "Multi-Stage Bootcamp Milestones: 3 sequential bootcamp stages (Discover, Build, Pitch) with automated deadline trackers and dynamic progression locks",
+          "Role-Based Access Control (RBAC): Dedicated environments for Participant Journey (RPG map & XP leaderboard), Mentor Workspace (review queue & rubrics), and Admin Operations (talent pool directory)",
+        ],
+        githubUrl: "https://github.com/fauzanarisanto",
+        nextProject: {
+          title: "Genius UNU 2026",
+          year: "2026",
+          role: "Gamified Campus Orientation Platform",
+          href: "/projects/genius-unu",
+        },
+      },
+      {
+        id: "04",
+        slug: "genius-unu",
+        role: "Lead IT & Digital Support",
+        year: "2026",
+        status: "Completed",
+        title: "Genius UNU 2026",
+        subtitle: "Real-Time Gamified Orientation & Campus Exploration Platform",
+        description:
+          "A real-time gamified campus orientation ecosystem featuring multi-role mobile web portals, interactive RPG quest modules, QR-based check-ins, and dynamic live leaderboards for 400+ university freshmen.",
+        href: "/projects/genius-unu",
+        image: "/images/genius-unu.jpg",
+        imageAlt: "Genius UNU 2026 Gamified Campus Exploration Platform Showcase",
+        gallery: [
+          "/images/genius-unu.jpg",
+        ],
+        tags: [
+          "Vue 3",
+          "Nuxt 4",
+          "Bun",
+          "Elysia.js",
+          "TypeScript",
+          "PostgreSQL",
+          "Drizzle ORM",
+          "WebSockets",
+          "Docker",
+          "TailwindCSS",
+        ],
+        fullDescription:
+          "Architected and deployed a multi-portal, high-concurrency gamification platform for Universitas Nahdlatul Ulama (UNU) Yogyakarta's 2026 orientation event (PKKMB). The system modernized physical campus exploration by turning 6 active building floors into a retro RPG-themed questline, enabling 400+ incoming freshmen to complete verified interactive challenges, scan QR stamps, and compete on a live real-time leaderboard.",
+        features: [
+          "Monorepo Architecture & Micro-Portals: Built a unified Bun-powered monorepo housing a mobile-first Vue 3 user PWA, an administrative Nuxt 4 portal with granular RBAC, and a lightweight Elysia/Hono backend microservice with shared type-safe domain contracts",
+          "Interactive Gamification Engine: Developed a plug-and-play mini-game runtime across 9 physical checkpoints with 51 verified knowledge questions, retro RPG mechanics, XP progression, and instant golden stamp unlocks",
+          "Role-Based Onboarding & Attendance Flow: Implemented end-to-end QR code validation workflows serving 3 distinct operator roles: Super Admins (live telemetry), Student Mentors/Buddies (mobile FGD evaluation), and Student Club (Ormawa) PICs (booth stamping & attendance verification)",
+          "Real-Time Data Streaming: Leveraged WebSockets and optimized PostgreSQL queries via Drizzle ORM to broadcast instant leaderboard score adjustments and stamp verification events for 400+ concurrent participants with sub-second latency",
+          "Resilient Production Deployment: Containerized the entire ecosystem with Docker Compose, orchestrating isolated backend, database, and client services with zero downtime and automated database seeding pipelines",
+        ],
+        githubUrl: "https://github.com/JurisDataNerd",
+        nextProject: {
           title: "ChainAid Web3 Donation",
           year: "2024",
           role: "Web3 & Smart Contract Integration",
@@ -217,7 +351,7 @@ export const site = {
         },
       },
       {
-        id: "03",
+        id: "05",
         slug: "chainaid",
         role: "Web3 & Smart Contract Integration",
         year: "2024",
@@ -253,7 +387,7 @@ export const site = {
         }
       },
       {
-        id: "04",
+        id: "06",
         slug: "agrinuklir",
         role: "Project Manager",
         year: "2025",
@@ -290,7 +424,7 @@ export const site = {
         },
       },
       {
-        id: "05",
+        id: "07",
         slug: "sisemok",
         role: "Fullstack Developer",
         year: "2025",
@@ -315,10 +449,16 @@ export const site = {
           "Maintenance request submission and tracking",
           "User-friendly dashboard for landlords and tenants",
         ],
-        githubUrl: "https://github.com/JurisDataNerd/SiSemok"
+        githubUrl: "https://github.com/JurisDataNerd/SiSemok",
+        nextProject: {
+          title: "Santri : Seeds of Hope",
+          year: "2025",
+          role: "Game Developer",
+          href: "/projects/santri-seeds-of-hope",
+        },
       },
       {
-        id: "06",
+        id: "08",
         slug: "santri-seeds-of-hope",
         role: "Game Developer",
         year: "2025",
