@@ -244,7 +244,7 @@ export function PrintPortfolio() {
             </p>
           </div>
           <span className="text-[8pt] font-mono text-slate-500 uppercase">
-            6 Core Projects
+            {projects.items.length} Core Projects
           </span>
         </div>
 
@@ -268,17 +268,17 @@ export function PrintPortfolio() {
                     <span className="px-2 py-0.5 rounded text-[7pt] font-bold uppercase tracking-wider bg-slate-200/80 text-slate-800 border border-slate-300">
                       {project.status || "Completed"}
                     </span>
-                    {project.id === "04" && (
+                    {project.slug === "agrinuklir" && (
                       <span className="px-2 py-0.5 rounded text-[7pt] font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-300">
                         Top 13 Finalist
                       </span>
                     )}
-                    {project.id === "05" && (
+                    {project.slug === "sisemok" && (
                       <span className="px-2 py-0.5 rounded text-[7pt] font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-300">
                         1st Place Winner
                       </span>
                     )}
-                    {project.id === "06" && (
+                    {project.slug === "santri-seeds-of-hope" && (
                       <span className="px-2 py-0.5 rounded text-[7pt] font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-300">
                         Top 10 Finalist
                       </span>
