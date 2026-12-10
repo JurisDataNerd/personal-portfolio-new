@@ -225,6 +225,7 @@ export const site = {
           "Public QR digital menu (/menu) with drink customization and QRIS/Cash/Transfer checkout",
           "Expo React Native Android app with expo-sqlite local storage and 58mm Bluetooth ESC/POS receipt printing",
         ],
+        liveUrl: "https://paparisa-pos.vercel.app/",
         nextProject: {
           title: "ECC Future Quest",
           year: "2026",
@@ -271,6 +272,7 @@ export const site = {
           "Role-Based Access Control (RBAC): Dedicated environments for Participant Journey (RPG map & XP leaderboard), Mentor Workspace (review queue & rubrics), and Admin Operations (talent pool directory)",
         ],
         githubUrl: "https://github.com/fauzanarisanto",
+        liveUrl: "https://bootcamp-siapimpact.ecc.co.id/",
         nextProject: {
           title: "Medskill Indonesia LMS",
           year: "2025",
