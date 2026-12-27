@@ -10,6 +10,7 @@ import { useState } from "react";
 
 export function Projects() {
   const { projects } = site;
+  const featuredProjects = projects.items.slice(0, 3);
   const [playKey, setPlayKey] = useState<number>(0);
 
   return (
@@ -39,9 +40,9 @@ export function Projects() {
         </motion.p>
       </div>
 
-      {/* Projects list — revealed one by one */}
+      {/* Projects list — 3 latest featured projects */}
       <div className="flex flex-col gap-24 md:gap-36">
-        {projects.items.map((project, index) => {
+        {featuredProjects.map((project, index) => {
           const isOdd = index % 2 === 1;
 
           return (
@@ -142,6 +143,41 @@ export function Projects() {
           );
         })}
       </div>
+
+      {/* Explore More Projects CTA */}
+      <motion.div
+        className="container mt-24 md:mt-32"
+        initial={{ opacity: 0, y: 32 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "-10% 0px" }}
+        transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <div className="border-t border-line pt-12 md:pt-16">
+          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-fg-subtle">
+            (Project Archive · {String(featuredProjects.length).padStart(2, "0")} of{" "}
+            {String(projects.items.length).padStart(2, "0")} Shown)
+          </p>
+          <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <div>
+              <span className="text-xs uppercase tracking-[0.16em] text-fg-muted sm:text-sm">
+                Full Collection · Web, Mobile, AI &amp; Web3
+              </span>
+              <Link href="/projects">
+                <h3 className="mt-2 font-display text-5xl text-fg transition-colors hover:text-fg-muted sm:text-6xl md:text-7xl leading-none">
+                  Explore More Projects
+                </h3>
+              </Link>
+            </div>
+            <Link
+              href="/projects"
+              className="link-draw w-fit font-display text-2xl uppercase tracking-wider text-fg sm:text-3xl"
+            >
+              View All Projects ({String(projects.items.length).padStart(2, "0")})
+              <span aria-hidden>→</span>
+            </Link>
+          </div>
+        </div>
+      </motion.div>
     </section>
   );
 }

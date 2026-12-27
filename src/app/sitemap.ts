@@ -12,6 +12,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
       images: [`${baseUrl}${site.portrait.src}`],
     },
+    {
+      url: `${baseUrl}/projects`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.9,
+      images: site.projects.items.map((item) => `${baseUrl}${item.image}`),
+    },
   ];
 
   site.projects.items.forEach((item) => {
