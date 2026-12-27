@@ -260,7 +260,7 @@ export function PrintPortfolio() {
                 <div>
                   <div className="flex items-center gap-2.5 flex-wrap">
                     <span className="font-mono text-xs font-bold text-slate-400">
-                      0{idx + 1}.
+                      {String(idx + 1).padStart(2, "0")}.
                     </span>
                     <h3 className="text-lg font-black text-slate-950 tracking-tight">
                       {project.title}

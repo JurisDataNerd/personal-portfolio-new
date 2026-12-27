@@ -119,6 +119,21 @@ export const site = {
       },
       {
         id: "02",
+        role: "Co-Founder",
+        company: "Kairav Studio",
+        period: "2026 — Present",
+        location: "Yogyakarta, Indonesia",
+        logo: "/kairav.png",
+        description:
+          "Co-founded Kairav Studio, a software house startup delivering custom websites, full-stack system integration, AI adoption, and IoT solutions from ideation to production.",
+        points: [
+          "Co-founded a software house startup built around turning product ideas into production-ready digital systems.",
+          "Led full-stack delivery across custom websites, system integration, applied AI adoption, and IoT solutions.",
+        ],
+        tags: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL", "AI Integration", "IoT"],
+      },
+      {
+        id: "03",
         role: "Fullstack Game & Web Developer",
         company: "Engineering Career Center (ECC)",
         period: "September 2026 — November 2026",
@@ -133,7 +148,7 @@ export const site = {
         tags: ["React 18", "TypeScript", "Phaser 3", "Vite", "Supabase", "PostgreSQL", "TailwindCSS"],
       },
       {
-        id: "03",
+        id: "04",
         role: "Lead IT & Digital Support",
         company: "GENIUS UNU 2026 — PKKMB UNU Jogja",
         period: "August 2026 — September 2026",
@@ -148,7 +163,7 @@ export const site = {
         tags: ["Vue 3", "Nuxt 4", "Bun", "Elysia.js", "TypeScript", "PostgreSQL", "Drizzle ORM", "WebSockets", "Docker"],
       },
       {
-        id: "04",
+        id: "05",
         role: "Laboratory Assistant",
         company: "UNU Yogyakarta",
         period: "November 2025 - January 2026",
@@ -163,7 +178,7 @@ export const site = {
         tags: ["Next.js", "Python", "Node.js", "PostgreSQL", "Data Structures", "Algorithms"],
       },
       {
-        id: "05",
+        id: "06",
         role: "Cyber Security Track Mentor",
         company: "Informatics Study Jam — Himatika UNU Jogja",
         period: "2025",
@@ -187,6 +202,48 @@ export const site = {
     items: [
       {
         id: "01",
+        slug: "kairav-studio",
+        role: "Co-Founder & Fullstack Engineer",
+        year: "2026",
+        status: "On-going",
+        title: "Kairav Studio",
+        subtitle: "Software House Startup — Website, System Integration, AI & IoT",
+        description:
+          "A software house startup turning ideas into production-ready systems — delivering custom websites, full-stack system integration, AI adoption, and IoT solutions.",
+        href: "/projects/kairav-studio",
+        image: "/images/kairav-01.webp",
+        imageAlt: "Kairav Studio Software House Showcase",
+        gallery: [
+          "/images/kairav-01.webp",
+        ],
+        tags: [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "TailwindCSS",
+          "Node.js",
+          "PostgreSQL",
+          "Framer Motion",
+          "AI Integration",
+          "IoT",
+        ],
+        fullDescription:
+          "Kairav Studio is a software house startup built around the philosophy 'Dari ide sampai sistem yang jalan' (From idea to running system). As Co-Founder, I lead product architecture and full-stack delivery across four core pillars: bespoke websites and landing pages, end-to-end system integration, practical AI adoption, and IoT-connected software ecosystems — shipping real-world platforms including GENIUS UNU Jogja 2026 and ECC SIAP IMPACT Future Quest.",
+        features: [
+          "Custom Website & Web App Engineering: High-craft interfaces, interactive motion, and scalable full-stack architectures",
+          "End-to-End System Integration: Connecting APIs, databases, payment gateways, and multi-portal workflows",
+          "Applied AI Adoption: Practical LLM workflows, automation, and intelligent product features tailored to business needs",
+          "IoT & Connected Solutions: Bridging hardware telemetry, real-time dashboards, and cloud infrastructure",
+        ],
+        nextProject: {
+          title: "Paparisa Coffee POS",
+          year: "2026",
+          role: "Full-Stack & Mobile Engineer",
+          href: "/projects/paparisa-coffee-pos",
+        },
+      },
+      {
+        id: "02",
         slug: "paparisa-coffee-pos",
         role: "Full-Stack & Mobile Engineer",
         year: "2026",
@@ -234,7 +291,7 @@ export const site = {
         },
       },
       {
-        id: "02",
+        id: "03",
         slug: "ecc-future-quest",
         role: "Lead Fullstack Developer",
         year: "2026",
@@ -281,7 +338,7 @@ export const site = {
         },
       },
       {
-        id: "03",
+        id: "04",
         slug: "medskill-lms",
         role: "Fullstack Developer",
         year: "2025",
@@ -319,7 +376,7 @@ export const site = {
         },
       },
       {
-        id: "04",
+        id: "05",
         slug: "praxis-osce",
         role: "Lead Developer",
         year: "2026",
@@ -355,7 +412,7 @@ export const site = {
         },
       },
       {
-        id: "05",
+        id: "06",
         slug: "genius-unu",
         role: "Lead IT & Digital Support",
         year: "2026",
@@ -400,7 +457,7 @@ export const site = {
         },
       },
       {
-        id: "06",
+        id: "07",
         slug: "chainaid",
         role: "Web3 & Smart Contract Integration",
         year: "2024",
@@ -436,7 +493,7 @@ export const site = {
         }
       },
       {
-        id: "07",
+        id: "08",
         slug: "agrinuklir",
         role: "Project Manager",
         year: "2025",
@@ -473,7 +530,7 @@ export const site = {
         },
       },
       {
-        id: "08",
+        id: "09",
         slug: "sisemok",
         role: "Fullstack Developer",
         year: "2025",
@@ -507,7 +564,7 @@ export const site = {
         },
       },
       {
-        id: "09",
+        id: "10",
         slug: "santri-seeds-of-hope",
         role: "Game Developer",
         year: "2025",
@@ -544,10 +601,10 @@ export const site = {
         ],
         liveUrl: "https://seeds-of-hope-eight.vercel.app/",
         nextProject: {
-          title: "Paparisa Coffee POS",
+          title: "Kairav Studio",
           year: "2026",
-          role: "Full-Stack & Mobile Engineer",
-          href: "/projects/paparisa-coffee-pos",
+          role: "Co-Founder & Fullstack Engineer",
+          href: "/projects/kairav-studio",
         },
       },
     ] as ProjectItem[],
