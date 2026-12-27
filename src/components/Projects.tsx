@@ -154,8 +154,7 @@ export function Projects() {
       >
         <div className="border-t border-line pt-12 md:pt-16">
           <p className="mb-4 text-xs uppercase tracking-[0.2em] text-fg-subtle">
-            (Project Archive · {String(featuredProjects.length).padStart(2, "0")} of{" "}
-            {String(projects.items.length).padStart(2, "0")} Shown)
+            (Project Archive)
           </p>
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div>
@@ -172,7 +171,7 @@ export function Projects() {
               href="/projects"
               className="link-draw w-fit font-display text-2xl uppercase tracking-wider text-fg sm:text-3xl"
             >
-              View All Projects ({String(projects.items.length).padStart(2, "0")})
+              View All Projects
               <span aria-hidden>→</span>
             </Link>
           </div>
